@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Body Size Customizer BP",
+    "description": "Customize player body part sizes via tags, a Script API UI form and Molang animations.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "uuid-placeholder",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "version": "1.0.0",
+      "dependencies": [
+        {
+          "module_name": "@minecraft/server",
+          "version": "2.9.0"
+        }
+      ]
+    }
+  ]
+}

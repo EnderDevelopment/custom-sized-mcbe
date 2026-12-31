@@ -1,0 +1,43 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.body_size.head": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "scale": "q.life_time > 0 ? (q.has_tag('bps.head.50') ? 0.5 : q.has_tag('bps.head.75') ? 0.75 : q.has_tag('bps.head.125') ? 1.25 : q.has_tag('bps.head.150') ? 1.5 : q.has_tag('bps.head.200') ? 2.0 : 1.0) : 1.0"
+        }
+      }
+    },
+    "animation.body_size.body": {
+      "loop": true,
+      "bones": {
+        "body": {
+          "scale": "q.life_time > 0 ? (q.has_tag('bps.body.50') ? 0.5 : q.has_tag('bps.body.75') ? 0.75 : q.has_tag('bps.body.125') ? 1.25 : q.has_tag('bps.body.150') ? 1.5 : q.has_tag('bps.body.200') ? 2.0 : 1.0) : 1.0"
+        }
+      }
+    },
+    "animation.body_size.arms": {
+      "loop": true,
+      "bones": {
+        "leftArm": {
+          "scale": "q.life_time > 0 ? (q.has_tag('bps.arms.50') ? 0.5 : q.has_tag('bps.arms.75') ? 0.75 : q.has_tag('bps.arms.125') ? 1.25 : q.has_tag('bps.arms.150') ? 1.5 : q.has_tag('bps.arms.200') ? 2.0 : 1.0) : 1.0"
+        },
+        "rightArm": {
+          "scale": "q.life_time > 0 ? (q.has_tag('bps.arms.50') ? 0.5 : q.has_tag('bps.arms.75') ? 0.75 : q.has_tag('bps.arms.125') ? 1.25 : q.has_tag('bps.arms.150') ? 1.5 : q.has_tag('bps.arms.200') ? 2.0 : 1.0) : 1.0"
+        }
+      }
+    },
+    "animation.body_size.legs": {
+      "loop": true,
+      "bones": {
+        "leftLeg": {
+          "scale": "q.life_time > 0 ? (q.has_tag('bps.legs.50') ? 0.5 : q.has_tag('bps.legs.75') ? 0.75 : q.has_tag('bps.legs.125') ? 1.25 : q.has_tag('bps.legs.150') ? 1.5 : q.has_tag('bps.legs.200') ? 2.0 : 1.0) : 1.0"
+        },
+        "rightLeg": {
+          "scale": "q.life_time > 0 ? (q.has_tag('bps.legs.50') ? 0.5 : q.has_tag('bps.legs.75') ? 0.75 : q.has_tag('bps.legs.125') ? 1.25 : q.has_tag('bps.legs.150') ? 1.5 : q.has_tag('bps.legs.200') ? 2.0 : 1.0) : 1.0"
+        }
+      }
+    }
+  }
+}

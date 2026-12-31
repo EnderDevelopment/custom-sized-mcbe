@@ -1,0 +1,22 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minecraft:player",
+      "animations": {
+        "body_size_head": "animation.body_size.head",
+        "body_size_body": "animation.body_size.body",
+        "body_size_arms": "animation.body_size.arms",
+        "body_size_legs": "animation.body_size.legs"
+      },
+      "scripts": {
+        "animate": [
+          "body_size_head",
+          "body_size_body",
+          "body_size_arms",
+          "body_size_legs"
+        ]
+      }
+    }
+  }
+}

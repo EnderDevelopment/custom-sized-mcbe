@@ -1,0 +1,18 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.body_size": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            "body_size_head",
+            "body_size_body",
+            "body_size_arms",
+            "body_size_legs"
+          ]
+        }
+      }
+    }
+  }
+}
